@@ -1,2 +1,2 @@
-# kgrosa-syr.edu
+# kgrosa
 my ist195 website
